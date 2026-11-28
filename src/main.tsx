@@ -13,6 +13,7 @@ import Resultados6k from './TripleCorona/Campeonato/Resultados_6k.tsx'
 import Resultados12k from './TripleCorona/Campeonato/Resultados12k.tsx'
 import Resultados21k from './TripleCorona/Campeonato/Resultados21k.tsx'
 import ScrollToTop from './ScrollToTop.tsx'
+import ManchegaTrailCard from './pages/ManchegaTrail.tsx'
 
 createRoot(document.getElementById('root')!).render(
   <StrictMode>
@@ -29,6 +30,7 @@ createRoot(document.getElementById('root')!).render(
           <Route path="/triple-corona/resultados-6k" element={<Resultados6k />} />
           <Route path="/triple-corona/resultados-12k" element={<Resultados12k />} />
           <Route path="/triple-corona/resultados-21k" element={<Resultados21k />} />
+          <Route path='/lamanchegatrail' element={<ManchegaTrailCard />} />
         </Routes>
         <Footer />
       </main>
