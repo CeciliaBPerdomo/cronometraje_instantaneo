@@ -17,7 +17,7 @@ function ComboPage() {
 
 			<article className="mb-5 flex w-full flex-col items-center justify-center border border-lime-400 bg-white p-6 text-center shadow-md">
 				<h1 className="text-2xl font-extrabold text-neutral-900">Resultados del campeonato</h1>
-				<p className="mt-2 text-lg font-semibold text-neutral-700">Luego de la 3er fecha</p>
+				<p className="mt-2 text-lg font-semibold text-neutral-700">Luego de la 4ta fecha</p>
 				<Link
 					to="/combo/resultados"
 					className="mt-3 inline-flex min-h-11 items-center justify-center border border-lime-500 bg-lime-500 px-5 py-2 text-sm font-bold uppercase tracking-wide text-white transition-colors hover:bg-lime-600"
